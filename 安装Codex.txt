@@ -1,0 +1,48 @@
+请帮我安装或升级 search-literature V1.1 文献检索 Skill。
+
+安装文件：
+install-search-literature-v1.1.py
+
+请直接完成以下工作：
+
+1. 检测当前电脑的Python及相关运行环境，
+   缺少的依赖自动安装。
+
+2. 检查是否已经安装旧版search-literature，
+   如果存在则先备份，再升级至V1.1。
+   如果不存在则直接全新安装。
+
+3. 执行安装命令：
+   python install-search-literature-v1.1.py --excel
+
+4. 检查以下新增文件及功能是否完整：
+   publishers.md
+   journals.tsv
+   collect.py
+   citations.py
+   report.py
+
+5. 检查内置144种期刊和229个ISSN是否完整。
+
+6. 检测Elsevier、ACS、Springer、Nature、
+   Science、Wiley、RSC等出版平台的访问情况。
+
+7. 分别实际测试：
+   DOI精确检索
+   出版社定向检索
+   ISSN期刊定向检索
+   Nature和Science主刊限定检索
+   中英文文献分类
+   Excel文献汇总导出
+
+8. 使用microplastics作为测试关键词，
+   检查Nature、Science、Environmental Science
+   & Technology、Water Research的定向检索效果。
+
+9. 确认Codex能够正确识别并调用新版Skill。
+
+请自动处理能够修复的问题，不要影响已有的
+其他Skill和Python环境。
+
+最终汇报安装路径、版本、测试结果、数据库
+访问权限以及仍然存在的问题。

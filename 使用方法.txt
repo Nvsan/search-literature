@@ -1,0 +1,17 @@
+$search-literature
+
+帮我全面检索微纳气泡促进微纳塑料向大气
+迁移的相关研究。
+
+除常规中英文数据库外，重点检索Elsevier、
+ACS、Springer、Nature、Science、Wiley、
+RSC等出版社旗下期刊。
+
+优先关注Nature和Science系列、ES&T、
+Water Research、JHM、CEJ等期刊，
+但不要遗漏其他期刊的直接相关研究。
+
+不限文献数量，进行参考文献和施引文献追踪，
+核实每篇文献的真实性、DOI及文章链接。
+
+按照中英文分别汇总，生成Excel文件。
